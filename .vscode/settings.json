@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "files.watcherExclude": {"**/.tools/**": true, "**/.venv/**": true, "**/.local/**": true},
+  "search.exclude": {"**/.tools": true, "**/.venv": true, "**/.local": true, "**/node_modules": true, "UI/dist": true}
+}

@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+.venv
+.tools
+.local
+**/node_modules
+**/test-results
+UI/UISkills
+UI/dist
+__pycache__
